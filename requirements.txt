@@ -1,0 +1,7 @@
+numpy
+pillow
+scikit-learn
+scikit-image
+optuna
+albumentations
+matplotlib

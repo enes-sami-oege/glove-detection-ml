@@ -1,0 +1,8 @@
+# Data is not part of this repository
+data/
+data_augmented/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
